@@ -8,4 +8,4 @@
 - [watch_CAD_Lapse_3](https://lapse.hackclub.com/timelapse/Nj_1IJPDT1lp)
 - **Github Audit:**
 - [Watch Github audit Lapse 1 ](https://lapse.hackclub.com/timelapse/RsMYvxn6JsLq) 
-- [Watch_Github_audit_Lapse_2]()
+- [Watch_Github_audit_Lapse_2](https://lapse.hackclub.com/timelapse/k5hQF113O92c)
